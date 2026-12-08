@@ -1,0 +1,224 @@
+# EDUCATIONAL NON-COMMERCIAL LICENSE
+
+Version 1.0
+
+Copyright (c) 2026 Seakumb Digital
+Developer: Malick Umair Rehan
+Contact:  | +0312-2384584
+
+Project:
+QR Code Attendance Management System
+
+Current Version:
+1.1.2
+
+1. PURPOSE
+
+---
+
+This software is made available primarily for educational and learning purposes.
+
+The purpose of this license is to allow students, educators, learners, researchers, hobbyists, and other non-commercial users to study, run, modify, and experiment with the software while restricting commercial use.
+
+2. GRANT OF NON-COMMERCIAL RIGHTS
+
+---
+
+Subject to the terms and conditions of this license, permission is granted to any person obtaining a copy of this software and associated source code to:
+
+* Use the software for personal learning and education.
+* Run the software on personal computers or educational systems.
+* Study the source code and application architecture.
+* Copy the software for educational purposes.
+* Modify the source code for educational purposes.
+* Create derivative works for educational or other permitted non-commercial purposes.
+* Demonstrate the software in classrooms, laboratories, tutorials, academic presentations, or similar educational environments.
+* Share unmodified or modified copies with other persons for permitted non-commercial and educational purposes.
+
+3. COMMERCIAL USE IS PROHIBITED
+
+---
+
+WITHOUT PRIOR WRITTEN PERMISSION FROM THE COPYRIGHT HOLDER, YOU MAY NOT:
+
+* Sell this software.
+* Sell copies, modified copies, or derivative works of this software.
+* Use this software in a paid commercial product or service.
+* Use this software as part of a commercial SaaS, hosting, or subscription service.
+* Charge users for access to this software.
+* Offer this software to customers as a paid service.
+* Include this software or substantial portions of it in a commercial product.
+* Use this software as a paid client deliverable.
+* Redistribute this software as a commercial download.
+* License or sublicense this software to another party for commercial use.
+* Monetize the software itself or a substantially modified version of it.
+* Use the software for a commercial attendance-management operation.
+
+Commercial use requires separate prior written permission from the copyright holder.
+
+4. EDUCATIONAL REDISTRIBUTION
+
+---
+
+You may redistribute copies of this software for educational and non-commercial purposes provided that:
+
+1. This license remains included with the software.
+2. The original copyright notice remains intact.
+3. The non-commercial restriction is clearly communicated to recipients.
+4. You do not represent yourself as the original copyright holder.
+5. You do not charge a fee specifically for the software itself.
+
+Reasonable costs associated with physical media, printing, educational administration, or similar incidental expenses do not grant permission for commercial exploitation of the software.
+
+5. MODIFICATIONS
+
+---
+
+You may modify the source code for educational and non-commercial purposes.
+
+Modified versions may be shared for permitted non-commercial purposes provided that:
+
+* This license remains included.
+* The original copyright notice is retained where applicable.
+* The modified version is clearly identified as modified.
+* The modified version is not presented as the official original version.
+* The modified version is not used commercially without written permission.
+
+6. ATTRIBUTION
+
+---
+
+When redistributing the project or a substantial portion of the project, the original copyright and license notices must remain included.
+
+You are encouraged to clearly acknowledge the original project and its author when presenting substantial portions of the project in educational work, demonstrations, tutorials, or derivative projects.
+
+Attribution does not grant permission for commercial use.
+
+7. THIRD-PARTY SOFTWARE
+
+---
+
+This license applies only to the original software and materials covered by this project.
+
+The project may contain, depend upon, reference, or load third-party software, frameworks, libraries, fonts, icons, or other assets.
+
+Examples may include:
+
+* AdminLTE
+* Bootstrap
+* Font Awesome
+* Chart.js
+* SweetAlert2
+* html5-qrcode
+* Composer packages
+* Other dependencies listed in composer.json
+
+Third-party software is NOT relicensed under this license unless its respective license expressly permits such relicensing.
+
+You must comply with the applicable license terms of all third-party software.
+
+Where a third-party component has its own license, that license takes precedence with respect to that component.
+
+The copyright holder of this project does not claim ownership of third-party software merely because it is used by, referenced by, or distributed with the project.
+
+8. PERSONAL DATA AND PRIVACY
+
+---
+
+This software may be capable of storing personal information, attendance records, photographs, identifiers, QR tokens, login information, and other data.
+
+You are responsible for ensuring that your use of the software complies with applicable privacy, data-protection, educational, employment, organizational, and other applicable laws and policies.
+
+Do not use real personal or sensitive information for testing or demonstrations unless you have appropriate authorization and safeguards.
+
+9. SECURITY
+
+---
+
+This software is provided primarily as an educational project.
+
+No guarantee is made that the software is secure, vulnerability-free, production-ready, or suitable for a particular environment.
+
+Before deploying the software on a public or production server, you are responsible for conducting your own security review and implementing appropriate security controls.
+
+This includes, where applicable:
+
+* HTTPS
+* Secure server configuration
+* Database security
+* Access control
+* Password policies
+* File permissions
+* Backup procedures
+* Monitoring
+* Logging
+* Privacy controls
+* Protection of personal information
+* Protection of configuration and environment files
+
+10. NO WARRANTY
+
+---
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER DISCLAIMS ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SECURITY, ACCURACY, RELIABILITY, AVAILABILITY, AND NON-INFRINGEMENT.
+
+11. LIMITATION OF LIABILITY
+
+---
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, LOSS OF DATA, LOSS OF PROFITS, LOSS OF BUSINESS, SECURITY INCIDENT, OR OTHER LIABILITY ARISING FROM THE USE OF, INABILITY TO USE, MODIFICATION OF, OR DISTRIBUTION OF THIS SOFTWARE.
+
+YOU USE THE SOFTWARE AT YOUR OWN RISK.
+
+12. NO TRADEMARK RIGHTS
+
+---
+
+This license does not grant permission to use any trademarks, logos, names, or branding belonging to the copyright holder or any third party, except as reasonably necessary to identify the software.
+
+Third-party trademarks and product names remain the property of their respective owners.
+
+13. COMMERCIAL LICENSE
+
+---
+
+If you wish to use this project commercially, contact the copyright holder to request written permission or a separate commercial license.
+
+Commercial permission may be granted at the sole discretion of the copyright holder and may be subject to additional terms or fees.
+
+14. TERMINATION
+
+---
+
+The rights granted under this license automatically terminate if you violate the terms of this license.
+
+Upon termination, you must stop using and distributing the software except to the extent that applicable law provides otherwise.
+
+Rights properly granted to recipients who have not violated this license are not automatically revoked solely because another person violated the license.
+
+15. ACCEPTANCE
+
+---
+
+By downloading, copying, installing, modifying, or using this software, you acknowledge that you have read and agree to the terms of this license.
+
+If you do not agree with these terms, do not use, copy, modify, or distribute the software.
+
+16. COPYRIGHT NOTICE
+
+---
+
+Copyright (c) 2026 Seakumb Digital
+Developer: Malick Umair Rehan
+Contact:  | +0312-2384584
+
+QR Code Attendance Management System
+Version 1.1.2
+
+Educational and Non-Commercial Use Only.
+
+Commercial use requires prior written permission.
+
+# END OF LICENSE

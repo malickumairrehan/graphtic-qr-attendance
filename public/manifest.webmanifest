@@ -1,0 +1,13 @@
+{
+  "name": "GraphTick Attendance Management System",
+  "short_name": "GraphTick",
+  "description": "QR code attendance management by GraphTick.",
+  "start_url": "./index.php?route=login",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1f2937",
+  "icons": [
+    {"src": "./assets/graphtick-icon.png", "sizes": "64x64", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

@@ -1,0 +1,2 @@
+# Defense in depth only. The preferred configuration keeps private/ outside the public document root.
+Require all denied
