@@ -1,5 +1,9 @@
 # GraphTick — QR Attendance & Payroll Management System
 
+<p align="center">
+  <img src="public/assets/graphtick-logo.png" alt="GraphTick Logo" height="120" />
+</p>
+
 **GraphTick** is a PHP 8.2+ and MySQL/MariaDB web application combining QR-code attendance tracking, a public attendance kiosk, role-based administration, leave management, and an integrated payroll & salary engine.
 
 ---
